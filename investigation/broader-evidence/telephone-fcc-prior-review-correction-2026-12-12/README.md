@@ -1,0 +1,15 @@
+# Correction: 2001 FCC order and Claircom custody already reviewed
+
+December 12, 2026. The [December 12 FCC comparison](https://github.com/AveLyra/911-conspiracy-investigation/blob/29634f7995ee609b1783833faace29680f204426/investigation/broader-evidence/telephone-fcc-2001-dual-licensees-2026-12-12/README.md) did not identify the [November 5 review of the same FCC order](https://github.com/AveLyra/911-conspiracy-investigation/blob/074c917cf37ad6b90751c6d9375a3d215362cc47/investigation/broader-evidence/telephone-claircom-2001-engineering-waivers-2026-11-05/README.md). That review already described Claircom and GTE Airfone as separate applicants and analyzed the joint request and October grant. Its saved source pin and the December download share SHA-256 `31e35efb350f4191c056882d998963a0c06270bc59f5991a415a1c240c6b2f35`. The repeat acquisition is not a new independent source or substantive finding; the December report remains intact as revision history. The duplicate check failed because it searched a narrow spelling of the order number rather than the carrier names, source URL and prior source pins together.
+
+The prior review also preserves an important wording difference omitted from the December comparison: the May 2001 notice describes an off-hours testing proposal, while the October order's cited grant paragraph states coordination and schedule-exchange conditions without a clock-hour window. These are different document passages and do not establish the contents of the original applications or actual testing. [May notice](https://docs.fcc.gov/public/attachments/DA-01-1216A1.pdf#page=2) · [October order](https://docs.fcc.gov/public/attachments/DA-01-2336A1.pdf#page=3).
+
+A separate [November 5 asset-custody review](https://github.com/AveLyra/911-conspiracy-investigation/blob/b7acacb001d8faf682e048e667ba1de1148c710e/investigation/broader-evidence/telephone-claircom-asset-custody-2026-11-05/README.md) had already identified the FCC cancellation filing and action notice. It also cites [FCC 04-287 ¶11](https://docs.fcc.gov/public/attachments/FCC-04-287A1.pdf#page=9), which reports SkyWay acquired the former Claircom air-ground system. That agency description does **not** identify transferred call records, backups or their current custodian. The executed agreement, asset schedules, carrier data and actual application bodies remain TODOs.
+
+## Follow-through
+
+- [ ] Search prior studies by source URL, hash, carrier names and application identifiers together before selecting further work.
+- [ ] Obtain the original transfer agreement and schedules, licensing applications, equipment and record inventories and retention documents; do not infer that SkyWay acquired or did not acquire call records.
+- [ ] Preserve the distinct application and grant language, AA provider descriptions, call-field conflicts and recipient records.
+
+Scope: compared the December report against the November 5 FCC order source pin and prior public research. No new carrier document, native event record or transfer agreement was examined.
