@@ -1,0 +1,11 @@
+# 2001 FCC toll-record rule: source cross-reference
+
+**TEL01–TEL04 · December 12, 2026.** The 2001 Code of Federal Regulations provides a primary source for the general toll-record language. This supplements earlier research; it does not establish a particular Airfone record's coverage or disposition.
+
+The [October 1, 2001 edition, 47 CFR §42.6, PDF p. 2](https://www.govinfo.gov/content/pkg/CFR-2001-title47-vol3/pdf/CFR-2001-title47-vol3-part42.pdf#page=2), acquired December 12, 2026, SHA-256 `d28c03b9a550cfee65fd9537cedb924c88ffe606b19fefb5670c7b435d2fd719`, describes an 18-month retention requirement for specified billing information for carriers offering or billing telephone toll service. This edition is as of October 1, not a stand-alone proof of the exact text in force September 11.
+
+The investigation's **November 15, 2026** prior research had already examined the October 2000 edition and the [September 19, 2001 FCC notice](https://www.govinfo.gov/content/pkg/FR-2001-09-19/pdf/01-23266.pdf#page=2), including the agency's description of carrier indexes. The December 12 [Verizon guide scope note](https://github.com/AveLyra/911-conspiracy-investigation/blob/802bb1d3757a2b9ccfdb65f49c68621b9201f35e/investigation/broader-evidence/telephone-verizon-retention-scope-2026-12-12/README.md) additionally records that a 2002-dated guide places a retention statement in its landline section. Preserve each source's date and wording. This note corrects the earlier omission of the November research in that guide note; it does not replace it.
+
+The regulatory language uses a carrier/toll-service scope, whereas the guide passage appears under a landline heading. Neither placement alone establishes applicability or nonapplicability to a specific Airfone call, whether a carrier kept particular records, or what happened after the minimum period. Existing differing call accounts remain unresolved.
+
+**TODO:** establish the rule and any intervening changes applicable on September 11, 2001; identify the actual billing carrier, toll classification, service-specific schedule, master index, legal holds and custody/disposition for relevant records. Scope: cited 2001 edition and prior research; no case-specific retention record or legal applicability determination was obtained.
