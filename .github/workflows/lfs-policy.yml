@@ -1,0 +1,30 @@
+name: LFS policy
+on:
+  pull_request:
+  push:
+    branches: ['**']
+  merge_group:
+permissions:
+  contents: read
+jobs:
+  check:
+    name: lfs-policy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha || github.sha }}
+          sparse-checkout: |
+            .github/scripts/lfs_policy.py
+            .github/tests/test_lfs_policy.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+          lfs: false
+      - name: Test policy checker
+        run: python3 -m unittest discover -s .github/tests -p test_lfs_policy.py
+      - name: Check introduced LFS pointers
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.merge_group.base_sha || github.event.before }}
+          HEAD_SHA: ${{ github.event.merge_group.head_sha || github.sha }}
+        run: python3 .github/scripts/lfs_policy.py
