@@ -2,6 +2,8 @@
 
 ## Start here: theory and evidence
 
+- **[All-branch reconciliation progress](research-update-2026-12-29/all-branch-reconciliation.md)**: public branch-tip inventory and 16 restored archival source notes; other candidates remain under review.
+
 - **[December public research reconciliation](research-update-2026-12-29/reconciliation-register.md)**: reviewed 39 December source records, added 11 archival notes, and documented the remaining publication backlog and evidence limits. See the [December 29 synthesis](research-update-2026-12-29/README.md).
 
 [Repository guide](repository-organization-2026-11-11/README.md): investigation materials, historical root documents and Faraday software. [WTC 7 historical summaries](wtc7/historical-summaries/README.md) identify the dated reports without treating them as the current master.
