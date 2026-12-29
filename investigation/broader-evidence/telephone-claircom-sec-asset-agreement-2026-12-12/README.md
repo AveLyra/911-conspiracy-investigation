@@ -1,0 +1,28 @@
+# Claircom–Sky Way: SEC-filed agreement and equipment schedule
+
+**TEL01 / TEL03 / TEL04 · AUD016-A1.** Accessed December 12, 2026. A previously missing agreement and its attached equipment schedule were located in a public SEC filing. They identify a concrete hardware-custody lead, but do not prove what files were present or what equipment actually changed hands. This supplements the [earlier asset-custody review](https://github.com/AveLyra/911-conspiracy-investigation/blob/b7acacb001d8faf682e048e667ba1de1148c710e/investigation/broader-evidence/telephone-claircom-asset-custody-2026-11-05/README.md), which had not acquired the agreement.
+
+## Acquired sources
+
+- [SEC Exhibit 10, asset purchase agreement and attachments](https://www.sec.gov/Archives/edgar/data/1175488/000101489703000004/skywaysb2am3ex10-1.txt), filed as part of accession **0001014897-03-000004**, SHA-256 `fa1f48a41e7f1cdb053fd59d3b78e121cb57be2eb6530c5b0e7606b353af4095`. Line numbers below refer to this exact 965-line downloaded exhibit. The [complete SEC submission](https://www.sec.gov/Archives/edgar/data/1175488/000101489703000004/0001014897-03-000004.txt) has SHA-256 `9feb43da47d76da02358d7b3744ee826040ceeb5ab032d81a461904c0b01fcc2` and identifies the filer and accession. Downloading the filed text does not independently authenticate a wet-ink contract or establish closing.
+- [SEC complaint, March 13, 2009, PDF p. 11 ¶¶45–46](https://www.sec.gov/files/litigation/complaints/2009/comp20960.pdf#page=11), SHA-256 `c090f5512e410e3034a3676b18e4a0f24411693c984d12adbb66d45ca10771e9`. Its relevant page was visually checked. The complaint is a pleading: its descriptions are allegations, not a court finding. The quoted 2003 AT&T letter is not itself attached in the inspected page.
+
+## What the filed exhibit describes
+
+The agreement is dated **January 16, 2003**. Section **1.2**, lines 29–35, describes the intended sale of equipment including servers listed in Schedule A-1. Section **1.5**, lines 66–83, describes a copy of specified ground-station lessor contact information and potentially additional agreed information; section **1.6**, lines 84–86, excludes the seller's other assets. Sections **1.3–1.4**, lines 37–64, say patent assignment and licensing require separate negotiation and do not occur under this agreement. Preserve these actual terms alongside other descriptions; they are not an inventory of files on any device.
+
+Schedule A-1, lines **648–683** and **760–790**, lists at each of two locations a GTAS/OPS processor and two call servers, including described internal and external disks and tape drives. It also lists other equipment. These are **scheduled devices**, not proof of delivery, that the drives retained 2001 calls, or that a tape drive had tapes. No actual file contents, forensic image, serial-level chain, wiping record or successor custody was examined. The filing contains typed `/s/` signatures for the main agreement, lines 404–417. Its attached bill-of-sale form has blank date and signature fields, lines 430–441 and 620–637; an executed closing bill and delivery inventory remain unlocated.
+
+## Conflicting descriptions preserved
+
+- The main agreement's price allocation, lines **90–102**, lists **$250,000 for equipment**. The attached bill-of-sale form, lines **448–451**, states **$300,000 for equipment**. Both are preserved; the form's blank signature fields and any later executed version or amendment matter. No preferred amount or explanation is assumed.
+- The agreement introduction names **Claircom Communications Group, Inc.** as seller; its main signature block names **AT&T Aviation Communications Group, Inc.**, while the attached form names Claircom. Preserve these labels; corporate relationship, legal capacity and any correction are not established by this comparison.
+- The SEC complaint alleges SkyWay purchased tower-location/specification information and spare parts and disputes broader publicity about a 166-tower network. The 2003 filed schedule lists processors, servers and other equipment as proposed sale items. The FCC separately describes acquisition of a former air-ground system. These statements have different authors, dates and procedural statuses, and their scopes and actual closing are unresolved. Neither the complaint nor this contract comparison proves which devices or data were delivered. [FCC order ¶11](https://docs.fcc.gov/public/attachments/FCC-04-287A1.pdf#page=9) · [Earlier analysis](https://github.com/AveLyra/911-conspiracy-investigation/blob/b7acacb001d8faf682e048e667ba1de1148c710e/investigation/broader-evidence/telephone-claircom-asset-custody-2026-11-05/README.md).
+
+## TODO
+
+- [ ] Obtain executed closing documents, amendments, bill of sale, item/serial and pickup inventories, and any AT&T letter or adjudicated record addressing actual transfer.
+- [ ] Obtain hardware disposition, sanitization, storage-media, backup, file-format and retention records; separately establish whether any 2001 call events were on the listed equipment.
+- [ ] Trace successors and any surviving records without assuming a transfer of data from a schedule of hardware. Preserve the 2001 call-record, clock and field-definition disputes independently.
+
+Scope: SEC filing metadata, agreement §§1–2, signature and bill-of-sale fields, selected schedule rows, and the visually checked complaint p. 11. No closing, serial-number verification, native carrier data, underlying AT&T letter, full litigation disposition or physical device was examined. SEC source bytes remain in the native research directory; this report does not republish personal contact details or signature images.

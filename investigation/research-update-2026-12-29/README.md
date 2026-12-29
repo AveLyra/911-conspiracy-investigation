@@ -1,5 +1,7 @@
 # Public research update — December 29, 2026
 
+See the [December reconciliation register](reconciliation-register.md) for the complete reviewed December cohort and individual source dispositions.
+
 This selective consolidation brings documentary findings from the November and December research into the public default branch. It is a source-review update, not a new theory of the attacks or a complete migration of the research archive. The distinction between a document's contents, an agency's findings, and conclusions independently established by the underlying evidence is essential.
 
 ## Steel provenance: document coverage and attribution
