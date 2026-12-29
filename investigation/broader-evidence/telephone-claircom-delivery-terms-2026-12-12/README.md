@@ -1,0 +1,22 @@
+# Claircom equipment: removal and disposal terms in an unsigned form
+
+**December 12, 2026 · TEL01/TEL03/TEL04 · AUD016-A1.** A further reading of the previously acquired 2003 SEC-filed agreement identifies specific potential equipment-custody records. It does not establish that the proposed bill of sale was executed, that the listed devices were delivered or disposed of, or that they held any September 11 call data. This supplements the [agreement and schedule review](https://github.com/AveLyra/911-conspiracy-investigation/blob/066a92b8b67a24d15dcac1b8442cb5a9dbbd74c9/investigation/broader-evidence/telephone-claircom-sec-asset-agreement-2026-12-12/README.md); the source itself was acquired there, not newly discovered here.
+
+## Observations, kept separate
+
+- The [filed agreement and attached form](https://www.sec.gov/Archives/edgar/data/1175488/000101489703000004/skywaysb2am3ex10-1.txt), SHA-256 `fa1f48a41e7f1cdb053fd59d3b78e121cb57be2eb6530c5b0e7606b353af4095`, was accessed December 12, 2026. Exact line numbers refer to that 965-line SEC exhibit. The main agreement states January 16, 2003 (lines 9–10) and describes a closing in January with the day blank or another mutually agreed date (lines 171–176). Its §§4.2–4.3 call for each party to deliver an executed bill of sale at or before closing (lines 178–193).
+- Attached Exhibit A, §4 (lines 458–473), says the buyer is responsible for removing and transporting equipment, provides for seller-premises access, states a $100-per-day storage fee after January 10, 2003, and says the seller may remove and destroy or otherwise dispose of equipment not removed by January 17, 2003. These are **form terms**, not a disposal or inventory record. The attached form's date and signatures are blank (lines 435–441 and 620–637). Whether a final executed form used these terms is unknown.
+- The main agreement is dated January 16 and the form names January 10 and January 17. Separately, a [company announcement](https://www.sec.gov/Archives/edgar/data/1128723/000110801703000704/e991.htm) says selected assets were purchased on July 9, 2003. These dates have different labels and appear in different records; preserve them without assuming a common deadline, actual closing date, extension, breach or explanation. The announcement is a company representation, not an executed bill or pickup log. The earlier local operations-transfer review also recorded the company’s July date and its limited scope.
+- The form also describes an embedded-software license limited to specified equipment uses, and excludes transfer of third-party software rights (lines 478–503). Neither provision inventories data or establishes that any software or historical calls actually moved. The earlier review separately preserves the agreement's patent terms, the proposed $250,000 equipment allocation versus the form's $300,000 figure, and the seller-name differences.
+
+## Why this matters and what it cannot show
+
+The clauses make executed sale documents, access authorizations, storage invoices, pickup/transport manifests, and any disposal or media-sanitization records concrete targets for tracing scheduled servers and disks. A term permitting disposal does not show that disposal happened, that the term was operative, or that historical data were present. The seller's premises, later custody and contents cannot be established from the form. No inference of destruction of evidence, intent, concealment or conspiracy follows.
+
+## TODO
+
+- [ ] Obtain any executed bill of sale, amendments, closing certificates, actual closing date and related written authorizations.
+- [ ] Seek pickup/access logs, transport and serial-level inventories, storage invoices, and any actual equipment or media disposition/sanitization records, including records indicating retention or no disposal.
+- [ ] Establish independently whether any listed drives contained call data and link any surviving records to specific 2001 calls and field definitions. Continue the separate acquisition of bankruptcy plan, inventory and successor custody records.
+
+Reading scope: the filed exhibit's cited lines and the company announcement's opening paragraph, compared with the prior source-pinned agreement and operations-transfer reports. No original executed bill, actual pickup/disposal record, physical device or call data was examined. A source-file hash checks identity of the acquired bytes, not execution or historical accuracy.

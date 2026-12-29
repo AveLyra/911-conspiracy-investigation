@@ -2,6 +2,8 @@
 
 ## Start here: theory and evidence
 
+- **[December public research reconciliation](research-update-2026-12-29/reconciliation-register.md)**: reviewed 39 December source records, added 11 archival notes, and documented the remaining publication backlog and evidence limits. See the [December 29 synthesis](research-update-2026-12-29/README.md).
+
 [Repository guide](repository-organization-2026-11-11/README.md): investigation materials, historical root documents and Faraday software. [WTC 7 historical summaries](wtc7/historical-summaries/README.md) identify the dated reports without treating them as the current master.
 
 - [Developing theory](urban-moving-systems/developing-theory-2026-11-06/README.md): the working model, proposed tests and competing explanations.
