@@ -77,3 +77,60 @@ Seven additional source notes were screened for document provenance or review co
 | `1863507efa46af268510d4c5e01939cb03d882f2` | Visual citation correction, not a new event finding. |
 
 After integrating the six exact notes and one status summary above, 369 of the non-archive candidate versions from the previous baseline remain for content/version review. The 405 archive versions and 270 alias placements still require separate dispositions. None of the historic branches was deleted or overwritten. The history reachability and document content counts remain separate.
+
+## Third branch review — December 29, 2026
+
+This review compares navigation and policy versions against pinned main [f0a8575](https://github.com/AveLyra/911-conspiracy-investigation/commit/f0a85756dc16416d45d83d71aece3ed18e5cb405). It does not adopt additional claims or rewrite research evidence. The second review left 369 non-archive candidate versions; four subsequent local policy dispositions reduce that count to 365 before this review.
+
+### Master-index versions already represented
+
+For each of the 14 historical master-index blobs below, every nonblank line (including its original whitespace) occurs in the same order in the current master index, whose blob is `c166cf62cb3563b948d31e70699dfe387f82448c`. Blank-line differences and historical placement are not treated as distinct research. One divergent master-index version remains in the queue.
+
+| Historical blob | Nonblank lines | Disposition |
+| --- | ---: | --- |
+| `07669915d277fd2a489bb17b5fce9cbd166568d0` | 16 | Retain current index |
+| `0ad750139a65b161f6bde75dc26e695f4d5ad64e` | 6 | Retain current index |
+| `0eec62b6b2ba6de022ecf06efc94c9de3404c499` | 189 | Retain current index |
+| `18085747f87933c2ca0915ddc29896a44c67cfbc` | 14 | Retain current index |
+| `2619296552eccb3aafbe0bb686fe8706a93504c7` | 22 | Retain current index |
+| `42332f4b91788326511ad3cbea0672b7080b8df1` | 13 | Retain current index |
+| `6fb5f8c27ae96b5437ac5935413bcc272c61bcd0` | 8 | Retain current index |
+| `7e91ffc092dc36d912a15b9d57e766b7d5bd4aa9` | 279 | Retain current index |
+| `8d731a11329724787d2438ccd1e7afdf1e82d8fd` | 9 | Retain current index |
+| `9d04f29ae8a27cd5d9fd8532a0a24f2a6eefcdf9` | 12 | Retain current index |
+| `a666c8abffdf79d8eaa110082cc70b6d206d942e` | 4 | Retain current index |
+| `acc53bb8a4493959786ff6a0479227681f43b9ac` | 55 | Retain current index |
+| `afc799e66079dbdd5b7708a1e3ca0b867ceb1e2b` | 53 | Retain current index |
+| `f1cce936428ba8d20f43a8e1ffeee762dbdda13e` | 7 | Retain current index |
+
+### Historic root navigation
+
+Ten older root README versions were compared with current blob `40c884ab29569265cb0f2adcdd71cb948381d70b`. Their differences concern earlier headings and introductory wording, historic summary and catalogue links, and the earlier Faraday location. The current root retains the broader project scope, explicit uncertainty, repository guide, current source catalogue, existing laboratory-release link and Faraday under its current directory. The former catalogue content remains separately queued; this disposition covers root navigation only. Do not resurrect obsolete links or replace current navigation.
+
+| Historical blob | Distinct nonblank lines absent after whitespace normalization | Disposition |
+| --- | ---: | --- |
+| `06034c0564bbaaa79512d7c915727715eaf3e78c` | 11 | Retain current root navigation |
+| `249df55bb2d37ab3153df1b405baf66a425ea8bd` | 8 | Retain current root navigation |
+| `3e9bb128dfaf38dd889567371f75baebc0016e65` | 11 | Retain current root navigation |
+| `a965b0d8c12d0ec02097442d0ad26ad9bdc5db4c` | 11 | Retain current root navigation |
+| `c6f725affe7cd44eca221378bc7352c58361366a` | 11 | Retain current root navigation |
+| `d0bd8fcab7203e760f1282f06d66663799a4378f` | 7 | Retain current root navigation |
+| `d31ab8f0141b2bd9a115a6ecd77c6e4c80ca56a5` | 11 | Retain current root navigation |
+| `e75eb0d5377880fe16012375656ba9d4654d3be6` | 8 | Retain current root navigation |
+| `f07965186faa1ce0cc79ad72c3339e2fd954db77` | 8 | Retain current root navigation |
+| `fce74b2f11ba21a8e375e56a156d3fb397785aa1` | 12 | Retain current root navigation |
+
+### Preserve current LFS policy
+
+The following four historical policy blobs were reviewed separately after the previous merge. The current policy blob `80d752a5c95d3467037b9be82e4e887b6c88a48a` remains unchanged. Historical exclusions or pre-current rules are not imported.
+
+| Historical policy blob | Disposition |
+| --- | --- |
+| `2f27fd72056bbbcfcaeb26dddd14ed1f95a22209` | Retain current policy |
+| `58766cb422cd548f364ef7c01b8d82600c1fa1c7` | Retain current policy |
+| `d36b5d4a73008f6c3c69fe30e573a0388c519b18` | Retain current policy |
+| `ef909299a2c99f9ec987031e2a2fca84ac39aebf` | Retain current policy |
+
+### Remaining inventory
+
+Of the original 1,096 differing path/content combinations, this review resolves 24 historical navigation versions and records the four earlier local policy dispositions. The current counts are 341 non-archive versions needing review, 405 archive versions held separately for scope review, 270 existing-object alias placements, 22 exact restores, 29 status-only representations, 15 superseded root navigation versions or policy versions combined (11 root, four policy), and 14 master-index versions already represented. Counts describe file versions, not new findings. The two divergent historical findings summaries and one lead review remain queued. No source branch, source blob, historical research conclusion, or access policy has been changed.
