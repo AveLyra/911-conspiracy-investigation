@@ -6,6 +6,8 @@ The [developing theory](investigation/urban-moving-systems/developing-theory-202
 
 ## Start here
 
+- **[December 29 public research update](investigation/research-update-2026-12-29/README.md):** document-version, recovery-site provenance, and historical telephone-record source checks, with their evidentiary limits.
+
 - **[Developing theory and tests](investigation/urban-moving-systems/developing-theory-2026-11-06/README.md):** the proposed sequence, evidence for and against each link, and the records that could change the assessment.
 - **[Master list](investigation/MASTER-LIST.md):** the integrated research index, recent findings, open leads and source limitations.
 - **[Repository guide](investigation/repository-organization-2026-11-11/README.md):** historical summaries, investigation materials and the Faraday research tool.
