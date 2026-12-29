@@ -1,0 +1,54 @@
+# Provisional audit of five original-record tracks
+
+**Scope and status, December 29, 2026.** This is an additive synthesis of the identified source reviews and their open dependencies. It does not authenticate unacquired originals, repeat experimental tests, settle historical intent, or certify that all possible public sources have been exhausted. The available documentary reviews and prior reproducible checks can be summarized provisionally; each unperformed test remains open. Source versions, conflicting observations, prior assessments and technical-track ownership remain unchanged. Progress in documentation is not a percentage of proof.
+
+## 1. FAA knowledge, correction and administrative disposition — B129 / PD01–PD04
+
+The [DOT inspector general report, printed page 12](https://www.oig.dot.gov/sites/default/files/cc2006085.pdf#page=12), recommended a correction to the May 2003 response and consideration of administrative action for two executives. It reported insufficient evidence for the specified intentional-falsehood or intentional-noncorrection conclusions while separately finding that three executives did not act to correct the known error. These statements and competing awareness/correction accounts have different scopes and must remain together. The [source-linked post-report review](https://github.com/AveLyra/911-conspiracy-investigation/blob/055ef54a857b46846d0038109bab7e108970f03a/investigation/broader-evidence/faa-postreport-disposition-2026-10-27/README.md) describes a recorded investigation closure and historical policy leads; it did not acquire a corrected QFR, delivery receipt or personnel decision. Investigation closure is not proof of recommendation implementation. A documented delivered correction and reasoned decision could weaken a concealment interpretation; an authenticated contrary instruction could strengthen one. Neither has been established.
+
+- **FAA01:** original drafts, attachments, approval and knowledge/routing chain — reopen on a new native message, version or identifiable recipient copy.
+- **FAA02:** corrected answer and delivery acknowledgment — reopen on actual corrected text or dispatch/receipt evidence.
+- **FAA03:** signed consideration/action/no-action, reasons and notification — reopen on a case-specific decision or supporting record.
+- **FAA04:** recommendation response, implementation/closure and applicable historical policy — reopen on a case-specific follow-up, governing edition or routing record. Recommendations 1–2 on p. 12 are distinct from 3–4 on p. 13; do not import audit deadlines without establishing applicability.
+
+## 2. Telephone calls and source joins — AUD016-A1 / TC05–TC06
+
+The [35-position UA93 comparison](https://github.com/AveLyra/911-conspiracy-investigation/blob/b2ac3d295182d0bc48fd53b6255b188caf54e9b1/investigation/broader-evidence/telephone-full-row-comparison-2026-10-28/README.md) reports 33 accepted printed-key pairs and two uncertain candidates in held reproductions, with matching supplied Connect values across the 35 candidate pairs. This is not 35 authenticated callers or independently verified conversations. The same review preserves operator-field readings **3?25 / 14?5** and SCP readings **7565 / 7555**; low resolution, source dependence, field units and native meanings remain open. AA77 and UA93 systems must not be treated as interchangeable. The [Commission's notes](https://govinfo.library.unt.edu/911/report/911Report_Notes.htm) explicitly qualify the association of four connected calls to the two Olson conversations; native call-leg identification remains unverified.
+
+- **TEL01:** complete Request 14 delivery, manifest, Bates/fax page accounting and release chain — reopen on a fuller file or authenticated inventory.
+- **TEL02:** native or release-authenticated Keyton forms, September 20 usage analysis and zero-duration exhibit construction — reopen on source attachments, native interview or worksheet.
+- **TEL03:** native event export, dictionary, key allocation, units and clocks — reopen on source-specific documentation or a higher-resolution authenticated original. Preserve AA77 **154/159** and the uncertain readings above.
+- **TEL04:** operator/bridge/transfer and receiving-office records, watch log and caller-assignment worksheets — reopen on a record supplying an actual leg or association. Preserve early connected/later unconnected, direct/collect and eight calls/seven displayed rows as separately attributed accounts; no particular explanation is established.
+
+## 3. Flight recorder, decoding and time — AUD016-A1 / TC01–TC04
+
+The separate technical owner acquired and inspected the [NTSB AA77 factual report](https://www.ntsb.gov/about/Documents/AAL77_fdr.pdf) (36 pages; reported SHA-256 `5784213460f2a2e422f853547611c62f1c71ccae50103f9ffc83a5cae40430cc`) and documented reproduction work on an archived candidate. A candidate's byte integrity or a decoded value does not authenticate aircraft origin, installed configuration or clock. The owner's readout-policy review distinguishes the official report's RAPS attribution from a later author's ROSE claims; the actual pipeline and error policy remain unjoined. Those software descriptions are preserved, not treated as mutually exclusive. Its reported page-code and terminal-field checks do not establish impact, flyover, tampering or complete audio coverage. This synthesis does not rerun or claim independent ownership of those tests.
+
+- **REC01:** official input identity, aircraft association, recorder configuration and recovery/custody — reopen on agency manifest, custody record or independently authenticated input.
+- **REC02:** installed format/version, fault/error rules and paired agency output — reopen on source-specific manuals, fault records or original output.
+- **REC03:** time-correlation report, independently identifiable radar/ATC anchors and authorized audio/continuity records — reopen on usable clock definitions and independent anchors. Fit offsets and residuals only from supported common events.
+
+## 4. Dust materials and matched specimens — AUD011-A2 / TC07–TC08
+
+[Harrit et al.](https://benthamopenarchives.com/contents/pdf/TOCPJ/TOCPJ-2-7.pdf), physical pp. 3, 11 and 14 / printed pp. 9, 17 and 20, describe sample origins, an aluminum-rich region and plotted heating traces. The technical review reports that the displayed figure 19 labels do not establish a heating result for the particular early collection used in that region; an absent label does not prove that collection was never heated. The published Al/O interpretation remains conditional on the measurement basis and calibration. [Millette's report](https://www.911facts.dk/resources/Millette/9119ProgressReport022912_rev1_030112web.pdf) presents coating-related FTIR, microscopy and other measurements, but is not a demonstrated same-specimen test of that region. Neither unmatched sample population resolves the other; published observations do not establish placement or historical cause.
+
+- **MAT01:** collection/custody and donor-to-chip-to-run-to-thermal-trace crosswalk — reopen on authenticated identifiers or matching run records.
+- **MAT02:** native spectra/maps, calibration, preparation/geometry and calorimetry/diffraction data — reopen on source-specific instrument files and settings. Published plots and conditional algebra are not experimental replication.
+- **MAT03:** authenticated matched-region comparison with controls — reopen on matched specimens or existing matched native data. A new physical experiment is not authorized by this audit.
+
+## 5. Steel preservation, transfer and attribution — AUD011/AUD016 / B188/H005
+
+[FEMA Appendix D](https://www.fema.gov/pdf/library/fema403_apd.pdf) and [NIST NCSTAR 1-3B](https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-3b.pdf) underpin the [candidate crosswalk](https://github.com/AveLyra/911-conspiracy-investigation/blob/88831b1b5436958547c9399306ff3c60ad8e1baf/investigation/broader-evidence/steel-attribution-roots-2026-10-27/README.md). Field records describe W14A/W14B as WTC 7 candidates; NIST lists corresponding pieces as unidentified. Neither label alone proves origin or misclassification; the attribution rationale and original custody join remain open. Preserve C12a/b separately from FEMA Sample 1 until evidence connects them. The preserved loss accounts matter, as do surviving steel and completed materials studies; neither side alone establishes the collapse mechanism.
+
+Two later reported descriptions give **September 22** and **September 26, 2001** for apparently comparable steel awards, without an established same-award join. The [published comparison](https://github.com/AveLyra/911-conspiracy-investigation/blob/e823d2388678a18838b2cbb96a6cd20c7db7b528/investigation/broader-evidence/steel-award-date-conflict-2026-12-29/README.md) keeps source limitations and alternate hypotheses visible. Award amounts, reported truckloads and draft-estimated barge weights have different units and scopes; no WTC 7 specimen is linked to a particular shipment.
+
+- **STL01:** preservation decisions, requests, routing, salvage/transfer terms and the DOC-NIST-2013-001311 outcome — reopen on a relevant decision, contract or response.
+- **STL02:** native inventory/version and alias history, yard photos, cutting/coupon and transfer logs — reopen on an actual source record or authenticated photo.
+- **STL03:** W14A/B marking, drawings, photographs and attribution worksheets — reopen on a source that joins the field identification to intake and decision. Preserve M14/M4 and M10 labeling differences in their own source contexts.
+- **STL04:** WJE field notes, selection/calibration and contractor-review draft, comments, delivery and acceptance — reopen on a native note or version/receipt record.
+
+## Operational boundaries and next action
+
+For every new source, preserve original bytes and competing accounts; record provenance, date, hash and exact locator where obtainable. Distinguish public summaries from originals and explain both confirming and disconfirming outcomes. Do not retry unchanged failed access routes or portray unavailable records as destroyed or suppressed. The City-index steel-addendum label, original 2002 job-summary report and original ISRI release remain acquisition leads, not authenticated source findings. The referenced audio/large media tests require a verified Intel store and the specified records; no media-dependent test is claimed here.
+
+This provisional audit completes the present consolidation deliverable only. It leaves all 18 original-input items and historical questions open to the extent listed; acquiring source-specific triggers and completing the full plan would change the assessment. No outreach, fee, filing, private correspondence, raw-data disclosure, deletion or source overwrite is authorized by this note.
